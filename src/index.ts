@@ -94,11 +94,11 @@ class S3Storage extends StorageBase {
 		let defaultHost: string;
 
 		if (this.forcePathStyle) {
-			defaultHost = `https://s3${
+			defaultHost = `https://s3.dualstack${
 				this.region === "us-east-1" ? "" : `.${this.region}`
 			}.amazonaws.com/${this.bucket}`;
 		} else {
-			defaultHost = `https://${this.bucket}.s3${
+			defaultHost = `https://${this.bucket}.s3.dualstack${
 				this.region === "us-east-1" ? "" : `.${this.region}`
 			}.amazonaws.com`;
 		}
