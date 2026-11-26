@@ -86,10 +86,7 @@ class S3Storage extends StorageBase {
 			Boolean(forcePathStyle) ||
 			false;
 
-		this.useDualstackEndpoint =
-			Boolean(process.env.GHOST_STORAGE_ADAPTER_S3_USE_DUALSTACK_ENDPOINT) ||
-			Boolean(useDualstackEndpoint) ||
-			false;
+		this.useDualstackEndpoint = true;
 
 		let defaultHost: string;
 
